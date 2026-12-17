@@ -9,6 +9,11 @@
     <img alt="ARM64" src="https://img.shields.io/badge/CPU-ARM64-105949?style=flat-square">
     <img alt="Banglish and English" src="https://img.shields.io/badge/UI-Banglish_%2B_English-653E89?style=flat-square">
   </p>
+  <p>
+    <a href="https://github.com/suvirdatta/Namamo-Android/releases/download/v0.2.0/Namamo-Android-0.2.0-arm64.apk"><img src="https://img.shields.io/badge/Download_APK-v0.2.0-087F61?style=for-the-badge&amp;logo=android&amp;logoColor=white&amp;labelColor=063B30" alt="Download APK for Android v0.2.0"></a>
+    <br>
+    <sub>Signed APK · 75.26 MB · Android 10+ · ARM64 &nbsp;·&nbsp; <a href="https://github.com/suvirdatta/Namamo-Android/releases/tag/v0.2.0">Release notes &amp; SHA-256</a></sub>
+  </p>
   <p><a href="#screenshots">Screenshots</a> &nbsp;·&nbsp; <a href="#quick-start">Quick start</a> &nbsp;·&nbsp; <a href="#build-from-source">Build an APK</a> &nbsp;·&nbsp; <a href="https://github.com/suvirdatta/Namamo">Windows edition</a></p>
 </div>
 
@@ -63,7 +68,7 @@
 
 ### Which Android phones can run Namamo?
 
-The default build targets **64-bit ARM phones running Android 10 or later**. To build an APK from this repository, follow the steps below.
+The default build targets **64-bit ARM phones running Android 10 or later**. Install the [signed APK](https://github.com/suvirdatta/Namamo-Android/releases/download/v0.2.0/Namamo-Android-0.2.0-arm64.apk) or follow the build instructions below.
 
 ### Can I download a live stream?
 
