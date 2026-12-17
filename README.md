@@ -1,26 +1,77 @@
+<div align="center">
+  <img src="android/app/src/main/res/drawable-nodpi/namamo.png" width="78" alt="Namamo app icon">
+  <h1>Namamo · Android Video &amp; Audio Downloader</h1>
+  <p><strong>লিংক দাও, নামায়া দিমু!</strong></p>
+  <p>Save an entire video, a short clip or just the audio from a link.</p>
+  <p>
+    <img alt="Android 10 and above" src="https://img.shields.io/badge/Android-10%2B-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=white">
+    <img alt="Flutter" src="https://img.shields.io/badge/Flutter-Dart-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white">
+    <img alt="ARM64" src="https://img.shields.io/badge/CPU-ARM64-105949?style=flat-square">
+    <img alt="Banglish and English" src="https://img.shields.io/badge/UI-Banglish_%2B_English-653E89?style=flat-square">
+  </p>
+  <p><a href="#screenshots">Screenshots</a> &nbsp;·&nbsp; <a href="#quick-start">Quick start</a> &nbsp;·&nbsp; <a href="#build-from-source">Build an APK</a> &nbsp;·&nbsp; <a href="https://github.com/suvirdatta/Namamo">Windows edition</a></p>
+</div>
+
+**Namamo** is a Flutter download manager for Android. It uses yt-dlp, FFmpeg and aria2c to save media from supported video pages, direct links and on-demand **HLS (.m3u8)** playlists. Choose the resolution, audio format and time range before starting a download.
+
+## Screenshots
+
+<table>
+  <tr>
+    <th width="33%">Banglish home</th>
+    <th width="33%">Audio &amp; bitrate</th>
+    <th width="33%">Light mode</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/home.png" alt="Namamo Android dashboard in Banglish with link input, platform shortcuts and recent downloads" width="100%"></td>
+    <td><img src="docs/screenshots/audio.png" alt="Choosing MP3 audio at 192 kbps for a sample video in Namamo" width="100%"></td>
+    <td><img src="docs/screenshots/light.png" alt="Android settings with the Rose accent, download folder and parallel downloads" width="100%"></td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>More screenshots · Iris, Rose and video quality selection</strong></summary>
+
 <p align="center">
-  <img src="src/assets/download-hero.webp" width="210" alt="Namamo media downloader">
+  <img src="docs/screenshots/iris.png" width="31%" alt="English home screen in the Iris theme">
+  <img src="docs/screenshots/rose.png" width="31%" alt="English home screen in the Rose theme">
+  <img src="docs/screenshots/quality.png" width="31%" alt="MP4 download with Best available video quality selected">
 </p>
 
-<h1 align="center">Namamo for Android</h1>
-<p align="center"><strong>লিংক দাও, নামায়া দিমু!</strong><br>
-Save video, audio and on-demand HLS streams on your phone.</p>
-<p align="center">Android 10+ · ARM64 · Flutter · Banglish &amp; English</p>
+</details>
 
-## From link to library
+## Quick start
 
-Paste a link on **Home** and tap **Find formats**. Pick an available video resolution or audio format. Use the two handles on the timeline to save a section of a video. The **Downloads** tab shows the queue, and **Library** opens completed files.
+1. **Paste a link.** Choose **All** or a shortcut for Facebook, YouTube, Instagram or TikTok. Tap **Find formats** to check what the source offers.
+2. **Choose what to save.** Select **Video** for MP4 or MKV. Select **Audio** for the original audio, MP3 or M4A. For videos with a known duration, turn on **Download a section** and drag the two handles to set the start and end.
+3. **Tap Download.** Follow progress in **Downloads**. Open completed files from **Library** or the **Download/Namamo** folder on your phone.
 
-| Feature | Options |
+> **বাংলায় শুরু করুন** — লিংক পেস্ট করে **খুঁইজা দেখি** চাপুন। ভিডিও বা অডিওর কোয়ালিটি বেছে **নামাই ফেলি** চাপুন। ডাউনলোড শেষ হলে **Library** ট্যাবে ফাইলটি পাবেন।
+
+## Video, audio and HLS downloads
+
+| What you want to do | How Namamo handles it |
 | --- | --- |
-| Sources | Supported video pages, direct media files and on-demand M3U8 playlists |
-| Video | MP4 or MKV, with source-dependent resolution choices |
-| Audio | Original audio, MP3 or M4A |
-| Queue | One to three parallel downloads, pause, resume, retry and cancel |
-| Storage | Downloads/Namamo or a folder selected through Android |
-| Appearance | Seven accents, light, dark and system themes, font size and progress motion |
+| Save an MP4 or MKV video | Choose an available resolution or set a preferred quality limit in Settings. |
+| Extract audio from a video | Select the original track or convert it to MP3 or M4A. Output bitrate options range from 128 to 320 kbps. |
+| Download an M3U8 playlist | Paste an on-demand HLS link into **All** or use **Quick Download → HLS / m3u8**. |
+| Manage a download queue | Run up to three downloads at a time. Pause, resume, retry or cancel individual jobs. |
+| Organize saved media | Choose a destination with the Android folder picker. Remove history entries while keeping the saved files. |
+| Customize the interface | Choose Banglish or English, seven accent colors, light or dark mode, font size and progress motion. |
 
-Removing a history entry keeps the saved media on the phone. Website support depends on the source and its access requirements. Use media you own or have permission to download.
+## Frequently asked questions
+
+### Which Android phones can run Namamo?
+
+The default build targets **64-bit ARM phones running Android 10 or later**. To build an APK from this repository, follow the steps below.
+
+### Can I download a live stream?
+
+Namamo supports completed, on-demand HLS playlists. Live recording is unavailable. Supported formats depend on the website and the particular link. Private, login-only or DRM-protected media may be unavailable. Save only media you own or have permission to download.
+
+### Where do links and files go?
+
+Namamo runs its download engines on your phone. They contact the source website to retrieve media. History and settings are stored locally. You can turn off **Autofill copied links** in Settings.
 
 ## Build from source
 
