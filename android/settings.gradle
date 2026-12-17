@@ -1,0 +1,14 @@
+pluginManagement {
+    def properties = new Properties()
+    def local = file('local.properties')
+    if (local.exists()) local.withInputStream { properties.load(it) }
+    def sdk = properties.getProperty('flutter.sdk') ?: System.getenv('FLUTTER_ROOT')
+    if (!sdk) throw new GradleException('Set FLUTTER_ROOT or run flutter pub get first.')
+    includeBuild("$sdk/packages/flutter_tools/gradle")
+    repositories { google(); mavenCentral(); gradlePluginPortal() }
+}
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
+}
+rootProject.name = 'Namamo'
+include ':app'

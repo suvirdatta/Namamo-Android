@@ -1,0 +1,21 @@
+name: namamo
+version: 0.2.0+3
+publish_to: none
+environment:
+  sdk: ">=3.7.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - src/assets/download-hero.webp
+    - src/assets/dashboard-ribbons-clean.webp
+    - src/assets/fonts/OFL.txt
+  fonts:
+    - family: Hind
+      fonts:
+        - asset: src/assets/fonts/HindSiliguri-Regular.ttf
+        - asset: src/assets/fonts/HindSiliguri-SemiBold.ttf
+          weight: 600
